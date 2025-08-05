@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Undangan Pernikahan</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Advent+Pro:wght@400;700&display=swap');
+
+    body {
+      font-family: 'Advent Pro', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #fceabb, #f8b500);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      max-width: 500px;
+      width: 90%;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.5em;
+      margin: 0;
+    }
+
+    p {
+      font-size: 1.1em;
+      margin: 10px 0;
+    }
+
+    .button {
+      margin-top: 20px;
+    }
+
+    button {
+      background-color: #f8b500;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1em;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #e0a000;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Undangan Pernikahan</h1>
+    <p>Dengan penuh rasa syukur, kami mengundang Anda untuk hadir di acara pernikahan kami:</p>
+    <h2>Ahmad & Aisyah</h2>
+    <p><strong>Tanggal:</strong> 15 September 2025</p>
+    <p><strong>Tempat:</strong> Gedung Serbaguna, Jakarta</p>
+    <div class="button">
+      <button onclick="konfirmasi()">Konfirmasi Kehadiran</button>
+    </div>
+  </div>
+
+  <script>
+    function konfirmasi() {
+      alert("Terima kasih telah mengonfirmasi kehadiran Anda!");
+    }
+  </script>
+</body>
+</html>
